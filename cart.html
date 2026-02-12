@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Panier - Maison Deeya</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-effect" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-brown" href="index.html">Maison Deeya</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">La Carte</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3 position-relative">
+                        <a class="nav-link cart-link active" href="cart.html">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-brown cart-count"
+                                id="nav-cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-sm btn-outline-brown rounded-circle" id="theme-toggle">
+                            <i class="bi bi-moon-fill" id="theme-icon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-light-brown py-5 mt-5">
+        <div class="container text-center py-5">
+            <h1 class="display-4 fw-bold text-brown font-playfair animate-up">Votre Panier</h1>
+            <p class="lead text-muted animate-up delay-100">Finalisez votre commande gourmande</p>
+        </div>
+    </header>
+
+    <!-- Cart Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Cart Items -->
+                <div class="col-lg-8 animate-up delay-200">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="card-body p-0">
+                            <div class="table-responsive">
+                                <table class="table align-middle mb-0">
+                                    <thead class="bg-light">
+                                        <tr>
+                                            <th class="ps-4">Produit</th>
+                                            <th>Prix</th>
+                                            <th>Quantité</th>
+                                            <th>Total</th>
+                                            <th></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="cart-items-container">
+                                        <!-- Items injected via JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                            <!-- Empty Cart Message -->
+                            <div id="empty-cart-msg" class="text-center py-5 d-none">
+                                <i class="bi bi-basket3 fs-1 text-muted mb-3 d-block"></i>
+                                <h4 class="text-muted">Votre panier est vide</h4>
+                                <a href="menu.html" class="btn btn-brown rounded-pill mt-3">Découvrir le menu</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary -->
+                <div class="col-lg-4 animate-up delay-300">
+                    <div class="card border-0 shadow-sm rounded-4 bg-light-brown">
+                        <div class="card-body p-4">
+                            <h4 class="font-playfair fw-bold mb-4">Résumé</h4>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="text-muted">Sous-total</span>
+                                <span class="fw-bold" id="cart-subtotal">0 FCFA</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="text-muted">Livraison</span>
+                                <span class="text-success">À définir via WhatsApp</span>
+                            </div>
+                            <hr>
+                            <div class="d-flex justify-content-between mb-4">
+                                <span class="fs-5 fw-bold">Total</span>
+                                <span class="fs-5 fw-bold text-brown" id="cart-total">0 FCFA</span>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="customerName" class="form-label">Votre Nom</label>
+                                <input type="text" class="form-control rounded-pill" id="customerName"
+                                    placeholder="Entrez votre nom">
+                            </div>
+
+                            <button onclick="checkoutWhatsApp()"
+                                class="btn btn-success w-100 rounded-pill py-3 shadow-lg hover-scale">
+                                <i class="bi bi-whatsapp me-2"></i>Commander sur WhatsApp
+                            </button>
+                            <p class="text-center small text-muted mt-3 mb-0">La commande sera finalisée directement sur
+                                WhatsApp avec notre équipe.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2024 Maison Deeya. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        // Cart Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            renderCart();
+        });
+
+        function renderCart() {
+            const cartItemsContainer = document.getElementById('cart-items-container');
+            const emptyMsg = document.getElementById('empty-cart-msg');
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+            cartItemsContainer.innerHTML = '';
+
+            if (cart.length === 0) {
+                cartItemsContainer.parentElement.classList.add('d-none');
+                emptyMsg.classList.remove('d-none');
+                updateTotals(0);
+                return;
+            }
+
+            cartItemsContainer.parentElement.classList.remove('d-none');
+            emptyMsg.classList.add('d-none');
+
+            let total = 0;
+
+            cart.forEach((item, index) => {
+                const subtotal = item.price * item.quantity;
+                total += subtotal;
+
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td class="ps-4">
+                        <div class="d-flex align-items-center">
+                            <img src="${item.img}" class="rounded-3 me-3 object-fit-cover" width="60" height="60" alt="${item.name}">
+                            <span class="fw-bold">${item.name}</span>
+                        </div>
+                    </td>
+                    <td>${item.price.toLocaleString()} FCFA</td>
+                    <td>
+                        <div class="input-group input-group-sm" style="width: 100px;">
+                            <button class="btn btn-outline-secondary" onclick="updateQuantity(${index}, -1)">-</button>
+                            <input type="text" class="form-control text-center bg-white" value="${item.quantity}" readonly>
+                            <button class="btn btn-outline-secondary" onclick="updateQuantity(${index}, 1)">+</button>
+                        </div>
+                    </td>
+                    <td class="fw-bold text-brown">${subtotal.toLocaleString()} FCFA</td>
+                    <td>
+                        <button class="btn btn-link text-danger p-0" onclick="removeFromCart(${index})">
+                            <i class="bi bi-trash"></i>
+                        </button>
+                    </td>
+                `;
+                cartItemsContainer.appendChild(tr);
+            });
+
+            updateTotals(total);
+        }
+
+        function updateQuantity(index, change) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            if (cart[index].quantity + change > 0) {
+                cart[index].quantity += change;
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            renderCart();
+            updateCartCount();
+        }
+
+        function removeFromCart(index) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.splice(index, 1);
+            localStorage.setItem('cart', JSON.stringify(cart));
+            renderCart();
+            updateCartCount();
+        }
+
+        function updateTotals(total) {
+            document.getElementById('cart-subtotal').textContent = total.toLocaleString() + ' FCFA';
+            document.getElementById('cart-total').textContent = total.toLocaleString() + ' FCFA';
+        }
+
+        function checkoutWhatsApp() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            if (cart.length === 0) return alert('Votre panier est vide !');
+
+            const name = document.getElementById('customerName').value.trim();
+            if (!name) return alert('Merci de renseigner votre nom pour la commande.');
+
+            let message = `Bonjour, je suis *${name}* et je souhaite passer commande chez *Maison Deeya* :\n\n`;
+            let total = 0;
+
+            cart.forEach(item => {
+                const subtotal = item.price * item.quantity;
+                total += subtotal;
+                message += `- ${item.quantity}x ${item.name} (${subtotal.toLocaleString()} FCFA)\n`;
+            });
+
+            message += `\n*TOTAL : ${total.toLocaleString()} FCFA*`;
+            message += `\n\nMerci de me confirmer la disponibilité et la livraison.`;
+
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/2250710964106?text=${encodedMessage}`;
+
+            // Clear cart logic if desired? Or keep it? Usually keep until confirmed.
+            // localStorage.removeItem('cart'); 
+
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+
+</html>

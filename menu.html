@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Carte - Maison Deeya</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar (Same as Index) -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-effect" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-brown" href="index.html">Maison Deeya</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">La Carte</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3 position-relative">
+                        <a class="nav-link cart-link" href="cart.html">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-brown cart-count"
+                                id="nav-cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-sm btn-outline-brown rounded-circle" id="theme-toggle">
+                            <i class="bi bi-moon-fill" id="theme-icon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-light-brown py-5 mt-5">
+        <div class="container text-center py-5">
+            <h1 class="display-4 fw-bold text-brown font-playfair animate-up">Notre Menu Gourmand</h1>
+            <p class="lead text-muted animate-up delay-100">Découvrez nos créations faites avec amour</p>
+        </div>
+    </header>
+
+    <!-- Filter Buttons -->
+    <section class="py-4 sticky-top bg-white border-bottom shadow-sm" style="top: 70px; z-index: 900;">
+        <div class="container">
+            <div class="d-flex overflow-auto gap-2 justify-content-lg-center" id="category-filters">
+                <button class="btn btn-brown rounded-pill px-4 active" data-filter="all">Tout</button>
+                <button class="btn btn-outline-brown rounded-pill px-4" data-filter="gateaux">Gâteaux</button>
+                <button class="btn btn-outline-brown rounded-pill px-4"
+                    data-filter="viennoiseries">Viennoiseries</button>
+                <button class="btn btn-outline-brown rounded-pill px-4" data-filter="pizzas">Pizzas</button>
+                <button class="btn btn-outline-brown rounded-pill px-4" data-filter="salés">Mini Salés</button>
+                <button class="btn btn-outline-brown rounded-pill px-4" data-filter="glaces">Glaces</button>
+                <button class="btn btn-outline-brown rounded-pill px-4" data-filter="boissons">Boissons</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4" id="products-container">
+                <!-- Products will be injected via JS -->
+                <!-- Static Example for SEO / Fallback -->
+                <div class="col-md-6 col-lg-3 product-item" data-category="gateaux">
+                    <div class="card product-card h-100 border-0 shadow-sm">
+                        <div class="product-img-wrapper position-relative">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600&auto=format&fit=crop"
+                                class="card-img-top" alt="Forêt Noire">
+                            <span class="badge bg-brown position-absolute top-0 end-0 m-3">Nouveau</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title font-playfair fw-bold mb-1">Forêt Noire</h5>
+                            <p class="text-muted small mb-3">Chocolat, crème chantilly, cerises</p>
+                            <h4 class="text-brown fw-bold mb-3">15 000 FCFA</h4>
+                            <button class="btn btn-outline-brown w-100 rounded-pill add-to-cart" data-id="1"
+                                data-name="Forêt Noire" data-price="15000"
+                                data-img="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600&auto=format&fit=crop">
+                                <i class="bi bi-bag-plus me-2"></i>Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 product-item" data-category="pizzas">
+                    <div class="card product-card h-100 border-0 shadow-sm">
+                        <div class="product-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop"
+                                class="card-img-top" alt="Pizza Reine">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title font-playfair fw-bold mb-1">Pizza Reine</h5>
+                            <p class="text-muted small mb-3">Jambon, Champignons, Fromage</p>
+                            <h4 class="text-brown fw-bold mb-3">6 000 FCFA</h4>
+                            <button class="btn btn-outline-brown w-100 rounded-pill add-to-cart" data-id="2"
+                                data-name="Pizza Reine" data-price="6000"
+                                data-img="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop">
+                                <i class="bi bi-bag-plus me-2"></i>Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- More items can be added dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2024 Maison Deeya. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cartToast" class="toast align-items-center text-white bg-brown border-0" role="alert"
+            aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body">
+                    <i class="bi bi-check-circle-fill me-2"></i> Produit ajouté au panier !
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+                    aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        // Additional Script for Menu Filtering and Adding to Cart
+        document.addEventListener('DOMContentLoaded', () => {
+            const productsContainer = document.getElementById('products-container');
+
+            // Dummy Data Generator (Normally fetched from JSON or API)
+            const products = [
+                { id: 1, name: 'Forêt Noire', category: 'gateaux', price: 15000, img: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600', desc: 'Chocolat, chantilly' },
+                { id: 2, name: 'Pizza Reine', category: 'pizzas', price: 6000, img: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600', desc: 'Jambon, fromage' },
+                { id: 3, name: 'Croissant Beurre', category: 'viennoiseries', price: 1000, img: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=600', desc: 'Pur beurre' },
+                { id: 4, name: 'Pain au Chocolat', category: 'viennoiseries', price: 1200, img: 'https://images.unsplash.com/photo-1608198093002-ad4e005484ec?q=80&w=600', desc: 'Croustillant' },
+                { id: 5, name: 'Brunch Solo', category: 'salés', price: 10000, img: 'https://images.unsplash.com/photo-1625937751876-4515cd8e7c4f?q=80&w=600', desc: 'Formule complète' },
+                { id: 6, name: 'Jus d\'Orange Mistral', category: 'boissons', price: 2000, img: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?q=80&w=600', desc: 'Frais pressé' },
+                { id: 7, name: 'Glace Vanille', category: 'glaces', price: 2500, img: 'https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?q=80&w=600', desc: '2 boules' },
+                { id: 8, name: 'Mini Burgers (x3)', category: 'salés', price: 4500, img: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600', desc: 'Boeuf, cheddar' },
+            ];
+
+            // Render Products
+            function renderProducts(filter = 'all') {
+                productsContainer.innerHTML = '';
+                const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+
+                filtered.forEach(p => {
+                    const col = document.createElement('div');
+                    col.className = 'col-md-6 col-lg-3 product-item animate-up';
+                    col.innerHTML = `
+                        <div class="card product-card h-100 border-0 shadow-sm">
+                            <div class="product-img-wrapper">
+                                <img src="${p.img}" class="card-img-top" alt="${p.name}" loading="lazy">
+                            </div>
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title font-playfair fw-bold mb-1">${p.name}</h5>
+                                <p class="text-muted small mb-3 flex-grow-1">${p.desc}</p>
+                                <h4 class="text-brown fw-bold mb-3">${p.price.toLocaleString()} FCFA</h4>
+                                <button class="btn btn-outline-brown w-100 rounded-pill add-to-cart mt-auto" 
+                                    data-id="${p.id}" 
+                                    data-name="${p.name}" 
+                                    data-price="${p.price}"
+                                    data-img="${p.img}">
+                                    <i class="bi bi-bag-plus me-2"></i>Ajouter
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                    productsContainer.appendChild(col);
+                });
+            }
+
+            renderProducts();
+
+            // Filter Logic
+            document.querySelectorAll('#category-filters button').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    // Update Active State
+                    document.querySelectorAll('#category-filters button').forEach(b => {
+                        b.classList.remove('active', 'btn-brown', 'text-white');
+                        b.classList.add('btn-outline-brown');
+                    });
+                    e.target.classList.remove('btn-outline-brown');
+                    e.target.classList.add('active', 'btn-brown', 'text-white');
+
+                    const filter = e.target.getAttribute('data-filter');
+                    renderProducts(filter);
+                });
+            });
+
+            // Add to Cart Logic (Delegation)
+            productsContainer.addEventListener('click', (e) => {
+                if (e.target.closest('.add-to-cart')) {
+                    const btn = e.target.closest('.add-to-cart');
+                    const product = {
+                        id: btn.dataset.id,
+                        name: btn.dataset.name,
+                        price: parseInt(btn.dataset.price),
+                        img: btn.dataset.img,
+                        quantity: 1
+                    };
+                    addToCart(product);
+                }
+            });
+
+            function addToCart(product) {
+                let cart = JSON.parse(localStorage.getItem('cart')) || [];
+                const existing = cart.find(item => item.id === product.id);
+
+                if (existing) {
+                    existing.quantity++;
+                } else {
+                    cart.push(product);
+                }
+
+                localStorage.setItem('cart', JSON.stringify(cart));
+                updateCartCount(); // Function from script.js
+
+                // Show Toast
+                const toastEl = document.getElementById('cartToast');
+                const toast = new bootstrap.Toast(toastEl);
+                toast.show();
+            }
+        });
+    </script>
+</body>
+
+</html>

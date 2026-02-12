@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-nous - Maison Deeya</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-effect" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-brown" href="index.html">Maison Deeya</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">La Carte</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3 position-relative">
+                        <a class="nav-link cart-link" href="cart.html">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-brown cart-count"
+                                id="nav-cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-sm btn-outline-brown rounded-circle" id="theme-toggle">
+                            <i class="bi bi-moon-fill" id="theme-icon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-light-brown py-5 mt-5">
+        <div class="container text-center py-5">
+            <h1 class="display-4 fw-bold text-brown font-playfair animate-up">Contactez-nous</h1>
+            <p class="lead text-muted animate-up delay-100">Nous sommes à votre écoute</p>
+        </div>
+    </header>
+
+    <!-- Contact Info & Hours -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <!-- Info -->
+                <div class="col-lg-6 animate-up delay-200">
+                    <div class="card border-0 shadow-lg rounded-4 overflow-hidden h-100">
+                        <div class="card-body p-5">
+                            <h3 class="font-playfair text-brown mb-4">Informations</h3>
+
+                            <div class="d-flex mb-4">
+                                <div class="bg-light-brown rounded-circle p-3 me-3 d-flex align-items-center justify-content-center"
+                                    style="width: 60px; height: 60px;">
+                                    <i class="bi bi-geo-alt fs-3 text-brown"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Adresse</h5>
+                                    <p class="text-muted mb-0">Abidjan, Cocody Faya, non loin de la pharmacie Saint
+                                        Martin</p>
+                                </div>
+                            </div>
+
+                            <div class="d-flex mb-4">
+                                <div class="bg-light-brown rounded-circle p-3 me-3 d-flex align-items-center justify-content-center"
+                                    style="width: 60px; height: 60px;">
+                                    <i class="bi bi-telephone fs-3 text-brown"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold mb-1">Téléphone & WhatsApp</h5>
+                                    <p class="text-muted mb-0">+225 07 10 96 41 06</p>
+                                    <a href="https://wa.me/2250710964106"
+                                        class="btn btn-sm btn-link text-brown px-0">Discuter sur WhatsApp</a>
+                                </div>
+                            </div>
+
+                            <hr class="my-4">
+
+                            <h3 class="font-playfair text-brown mb-4">Horaires d'ouverture</h3>
+                            <ul class="list-unstyled">
+                                <li class="d-flex justify-content-between py-2 border-bottom">
+                                    <span class="fw-bold">Lundi - Dimanche</span>
+                                    <span class="text-brown fw-bold">06h00 - 22h00</span>
+                                </li>
+                            </ul>
+                            <div class="alert alert-info mt-3 d-flex align-items-center">
+                                <i class="bi bi-cup-hot-fill me-2 fs-4"></i>
+                                <div>
+                                    <strong>Brunch Spécial :</strong><br>
+                                    Vendredi à Dimanche (10k / Pers)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="col-lg-6 animate-up delay-300">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100" style="min-height: 500px;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15889.377983177656!2d-3.9666!3d5.3666!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc19337834bc9e9%3A0x6a055375531d041e!2sCocody%2C%20Abidjan%2C%20C%C3%B4te%20d&#39;Ivoire!5e0!3m2!1sfr!2s!4v1700000000000!5m2!1sfr!2s"
+                            width="100%" height="100%" style="border:0; min-height: 500px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2024 Maison Deeya. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/2250710964106" target="_blank"
+        class="whatsapp-float shadow-lg d-flex justify-content-center align-items-center animate-bounce">
+        <i class="bi bi-whatsapp fs-2 text-white"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

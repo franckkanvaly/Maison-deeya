@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Deeya - Pâtisserie, Boulangerie, Pizzéria, Glacier</title>
+    <meta name="description"
+        content="Maison Deeya - Votre destination gourmande à Abidjan pour gâteaux, viennoiseries, pizzas, glaces et brunch.">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-effect" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-brown" href="index.html">Maison Deeya</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">La Carte</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 position-relative">
+                        <a class="nav-link cart-link" href="cart.html">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-brown cart-count"
+                                id="nav-cart-count">
+                                0
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-sm btn-outline-brown rounded-circle" id="theme-toggle">
+                            <i class="bi bi-moon-fill" id="theme-icon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section d-flex align-items-center text-center text-white position-relative"
+        style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1920&auto=format&fit=crop');">
+        <div class="container position-relative z-2 hero-content">
+            <h1 class="display-3 fw-bold mb-4 font-playfair animate-up">Bienvenue chez Maison Deeya</h1>
+            <p class="lead mb-5 animate-up delay-100">Pâtisserie · Boulangerie · Pizzéria · Glacier</p>
+            <div class="d-flex justify-content-center gap-3 animate-up delay-200">
+                <a href="#brunch" class="btn btn-brown btn-lg px-4 rounded-pill shadow-sm">Découvrir le Brunch</a>
+                <a href="menu.html" class="btn btn-outline-light btn-lg px-4 rounded-pill shadow-sm">Voir la Carte</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Brunch Promo Section -->
+    <section id="brunch" class="py-5 bg-light-brown position-relative">
+        <div class="container py-5">
+            <div class="row align-items-center"> <!-- Changed to align-items-center -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1625937751876-4515cd8e7c4f?q=80&w=1000&auto=format&fit=crop"
+                        alt="Brunch Maison Deeya" class="img-fluid rounded-4 shadow-lg hover-scale">
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <span class="badge bg-brown text-white mb-2 py-2 px-3 rounded-pill text-uppercase spacing-1">Offre
+                        Spéciale</span>
+                    <h2 class="display-5 fw-bold text-brown font-playfair mb-4">Le Brunch Gourmand</h2>
+                    <p class="lead text-muted mb-4">Savourez un moment de pure gourmandise chaque week-end. Un
+                        assortiment exquis de viennoiseries, mini-salés, jus naturels et gâteaux.</p>
+
+                    <div class="d-flex flex-column gap-3 mb-4">
+                        <div class="d-flex align-items-center gap-3 p-3 bg-white rounded-3 shadow-sm ticket-brunch">
+                            <i class="bi bi-calendar-check fs-2 text-brown"></i>
+                            <div>
+                                <h5 class="mb-0 fw-bold">Du Vendredi au Dimanche</h5>
+                                <small class="text-muted">Disponible sur place</small>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 p-3 bg-white rounded-3 shadow-sm ticket-brunch">
+                            <i class="bi bi-tag fs-2 text-brown"></i>
+                            <div>
+                                <h5 class="mb-0 fw-bold">10 000 FCFA / Personne</h5>
+                                <small class="text-muted">Tarif Duo : 15 000 FCFA</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/2250710964106?text=Bonjour, je souhaite réserver pour le brunch."
+                        target="_blank" class="btn btn-brown btn-lg rounded-pill px-4 shadow-hover">
+                        <i class="bi bi-whatsapp me-2"></i>Réserver maintenant
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos Produits Preview -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-6 fw-bold text-brown font-playfair">Nos Spécialités</h2>
+                <div class="divider mx-auto my-3 bg-brown"></div>
+                <p class="text-muted">Découvrez un avant-goût de nos créations artisanales</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card position-relative overflow-hidden rounded-4 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600&auto=format&fit=crop"
+                            class="img-fluid w-100 h-100 object-fit-cover transition-transform" alt="Gâteaux">
+                        <div class="overlay d-flex align-items-end p-4">
+                            <h4 class="text-white fw-bold mb-0">Gâteaux</h4>
+                        </div>
+                        <a href="menu.html#gateaux" class="stretched-link"></a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card position-relative overflow-hidden rounded-4 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=600&auto=format&fit=crop"
+                            class="img-fluid w-100 h-100 object-fit-cover transition-transform" alt="Viennoiseries">
+                        <div class="overlay d-flex align-items-end p-4">
+                            <h4 class="text-white fw-bold mb-0">Viennoiseries</h4>
+                        </div>
+                        <a href="menu.html#viennoiseries" class="stretched-link"></a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card position-relative overflow-hidden rounded-4 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop"
+                            class="img-fluid w-100 h-100 object-fit-cover transition-transform" alt="Pizzas">
+                        <div class="overlay d-flex align-items-end p-4">
+                            <h4 class="text-white fw-bold mb-0">Pizzas</h4>
+                        </div>
+                        <a href="menu.html#pizzas" class="stretched-link"></a>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card position-relative overflow-hidden rounded-4 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?q=80&w=600&auto=format&fit=crop"
+                            class="img-fluid w-100 h-100 object-fit-cover transition-transform" alt="Glaces">
+                        <div class="overlay d-flex align-items-end p-4">
+                            <h4 class="text-white fw-bold mb-0">Glaces</h4>
+                        </div>
+                        <a href="menu.html#glaces" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="menu.html" class="btn btn-outline-brown btn-lg rounded-pill px-5">Voir tout le menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5 pt-5 mt-auto">
+        <div class="container">
+            <div class="row g-4 justify-content-between">
+                <div class="col-md-4">
+                    <h3 class="font-playfair text-brown mb-3">Maison Deeya</h3>
+                    <p class="text-white-50">Votre escale gourmande à Abidjan. Pâtisserie fine, boulangerie artisanale,
+                        glaces onctueuses et pizzas savoureuses.</p>
+                    <div class="d-flex gap-3 social-icons">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="https://wa.me/2250710964106" class="text-white fs-4"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Horaires</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2"><span class="text-white">Lundi - Dimanche</span></li>
+                        <li>06h00 - 22h00</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Contact</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2 text-brown"></i>Abidjan, Cocody Faya, près
+                            pharmacie St Martin</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2 text-brown"></i>+225 07 10 96 41 06</li>
+                        <li><i class="bi bi-envelope me-2 text-brown"></i>contact@maisondeeya.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-5 pt-4 text-center text-white-50">
+                <p class="mb-0">&copy; 2026 Maison Deeya. Tous droits réservés. Design by STANE.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/2250710964106" target="_blank"
+        class="whatsapp-float shadow-lg d-flex justify-content-center align-items-center animate-bounce">
+        <i class="bi bi-whatsapp fs-2 text-white"></i>
+    </a>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
